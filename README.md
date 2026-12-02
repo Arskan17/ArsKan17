@@ -1,7 +1,7 @@
 Might start streaming random coding sessions or not. Anyways go subscribe to my [channel](https://www.twitch.tv/level1code)
 
 # "Experience"
-I mainly work on ML pipelines, like RAG, agentic loops, and cognitive models.  
+I mainly work on ML pipelines, like graph-RAGs, agentic loops, and cognitive models.  
 I like scripting. I always find it rewarding when I can cook up something real quick that just works.  
 I keep my home server under my bed, trying to avoid any surprises.
 
