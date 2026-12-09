@@ -6,11 +6,9 @@ I like scripting. I always find it rewarding when I can cook up something real q
 I keep my home server under my bed, trying to avoid any surprises.
 
 # Currently learning
-- Claude
+- Bend
 - Rust
 - Zig
-- C++
-- ML
 
 # Concerns
 This one is the opposite, but I feel like I'd be miserable in a future where I'd have to talk to robots. I guess the Turing test must be updated huh? higher inteligence doesn't mean anything anymore. As "Sam the altman gpt" says, intelligence is a comodity like electricity and gas.  
