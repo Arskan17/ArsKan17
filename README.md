@@ -2,7 +2,7 @@ Might start streaming random coding sessions or not. Anyways go subscribe to my 
 
 # "Experience"
 I mainly work on ML pipelines, like graph-RAGs, agentic loops, and cognitive models.  
-I like scripting. I always find it rewarding when I can cook up something real quick that just work.  
+Scripting is the best part of programming. I always find it rewarding when I can cook up something real quick that just work.  
 My home server is under my bed, trying to avoid any surprises.
 
 # Currently learning
